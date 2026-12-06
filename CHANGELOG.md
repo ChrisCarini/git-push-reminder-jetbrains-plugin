@@ -17,6 +17,12 @@
 
 ### Security
 
+## [4.2.0] - 2026-12-06
+
+### Changed
+
+- Upgrading IntelliJ from 2026.2.4 to 2026.3
+
 ## [4.1.5] - 2026-10-30
 
 ### Changed
@@ -470,7 +476,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.1.5...HEAD
+[Unreleased]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.2.0...HEAD
+[4.2.0]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.1.5...v4.2.0
 [4.1.5]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.1.4...v4.1.5
 [4.1.4]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.1.3...v4.1.4
 [4.1.3]: https://github.com/ChrisCarini/git-push-reminder-jetbrains-plugin/compare/v4.1.2...v4.1.3
